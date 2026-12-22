@@ -1,0 +1,21 @@
+.car-card {
+    display: flex;
+    margin-top: 20px;
+    padding: 10px;
+    border: 2px solid gray;
+    border-radius: 15px;
+}
+
+.car-img {
+    width: 200px;
+    height: 140px;
+    border-radius: 15px;
+}
+
+.car-info {
+    padding: 10px;
+}
+
+.car-price {
+    color: seagreen;
+}

@@ -1,0 +1,35 @@
+.car-container {
+    display: flex;
+    padding: 30px;
+}
+
+.car-box {
+    margin: 10px;
+    padding: 20px;
+    border: 2px solid darkslateblue;
+    border-radius: 20px;
+}
+
+.car-left {
+    width: 600px;
+}
+
+.car-right {
+    width: 350px;
+    text-align: center;
+}
+
+.car-input {
+    width: 250px;
+    margin-top: 15px;
+    padding: 8px;
+}
+
+.car-btn {
+    margin: 10px;
+    padding: 8px;
+    color: white;
+    background-color: darkslateblue;
+    border: 2px solid darkslateblue;
+    border-radius: 20px;
+}
